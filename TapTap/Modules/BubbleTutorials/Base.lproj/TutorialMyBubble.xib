@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light</string>
+            <string>SpaceGrotesk-Light_Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TutorialMyBubble" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="300" height="559"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="bubbleArrow" translatesAutoresizingMaskIntoConstraints="NO" id="PVY-rd-D2V">
+                    <rect key="frame" x="0.0" y="0.0" width="50" height="130"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="130" id="CbY-Sm-KA4"/>
+                        <constraint firstAttribute="width" constant="50" id="NIt-Zl-36L"/>
+                    </constraints>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aG4-IJ-Hrf">
+                    <rect key="frame" x="50" y="67" width="240" height="100"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="coachMyBubble" translatesAutoresizingMaskIntoConstraints="NO" id="ifA-Qd-XGV">
+                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="nHn-Mu-GMP"/>
+                                <constraint firstAttribute="width" constant="100" id="uuA-Sw-dw8"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="VIEW:" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7hy-0i-Iym">
+                            <rect key="frame" x="110" y="12" width="120" height="18"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="yellowNew"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="See all the groups you are part of." lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="k6Z-KM-4ZF">
+                            <rect key="frame" x="112" y="31.999999999999996" width="120" height="53.666666666666657"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="ifA-Qd-XGV" secondAttribute="bottom" id="10F-a4-J53"/>
+                        <constraint firstAttribute="trailing" secondItem="7hy-0i-Iym" secondAttribute="trailing" constant="10" id="2Mx-gD-OdU"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="k6Z-KM-4ZF" secondAttribute="bottom" id="Duy-7H-ewi"/>
+                        <constraint firstItem="7hy-0i-Iym" firstAttribute="top" secondItem="aG4-IJ-Hrf" secondAttribute="top" constant="12" id="HYL-uS-exJ"/>
+                        <constraint firstItem="ifA-Qd-XGV" firstAttribute="leading" secondItem="aG4-IJ-Hrf" secondAttribute="leading" id="OpP-kz-h81"/>
+                        <constraint firstItem="k6Z-KM-4ZF" firstAttribute="top" secondItem="7hy-0i-Iym" secondAttribute="bottom" constant="2" id="XR6-oS-aTQ"/>
+                        <constraint firstAttribute="trailing" secondItem="k6Z-KM-4ZF" secondAttribute="trailing" constant="8" id="ZaD-YT-hz6"/>
+                        <constraint firstItem="k6Z-KM-4ZF" firstAttribute="leading" secondItem="ifA-Qd-XGV" secondAttribute="trailing" constant="12" id="aFa-ro-0Jj"/>
+                        <constraint firstItem="7hy-0i-Iym" firstAttribute="leading" secondItem="ifA-Qd-XGV" secondAttribute="trailing" constant="10" id="gHv-al-QvU"/>
+                        <constraint firstItem="ifA-Qd-XGV" firstAttribute="top" secondItem="aG4-IJ-Hrf" secondAttribute="top" id="xAf-N5-shk"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="aG4-IJ-Hrf" secondAttribute="trailing" constant="10" id="0Np-Wz-Oyr"/>
+                <constraint firstItem="PVY-rd-D2V" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="5QF-UG-QxX"/>
+                <constraint firstItem="aG4-IJ-Hrf" firstAttribute="centerY" secondItem="PVY-rd-D2V" secondAttribute="centerY" multiplier="1.8" id="H6o-m5-4zR"/>
+                <constraint firstItem="aG4-IJ-Hrf" firstAttribute="leading" secondItem="PVY-rd-D2V" secondAttribute="trailing" id="THG-TY-ng2"/>
+                <constraint firstItem="PVY-rd-D2V" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="dcu-bT-tkZ"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-289.3129770992366" y="-59.507042253521128"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="bubbleArrow" width="57.666667938232422" height="168.33332824707031"/>
+        <image name="coachMyBubble" width="97" height="97"/>
+        <namedColor name="whiteColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="yellowNew">
+            <color red="1" green="0.80000001192092896" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

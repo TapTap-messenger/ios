@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light_Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="GroupMsgPinTVC" rowHeight="58" id="KGk-i7-Jjw" customClass="GroupMsgPinTVC" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="335" height="58"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="335" height="58"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QDs-UZ-9zq">
+                        <rect key="frame" x="0.0" y="0.0" width="335" height="58"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pin.square.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="oEh-Mw-SLq">
+                                <rect key="frame" x="10" y="9.6666666666666625" width="30" height="29.000000000000007"/>
+                                <color key="tintColor" red="1" green="0.80000001190000003" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="30" id="6zH-Fz-U90"/>
+                                    <constraint firstAttribute="height" constant="32" id="Fbn-ob-KE3"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Call me at 9PM" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ODs-2X-krO">
+                                <rect key="frame" x="48" y="16.333333333333332" width="279" height="15.333333333333332"/>
+                                <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Regular" family="Space Grotesk" pointSize="12"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" name="ViewBGGrey"/>
+                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="ODs-2X-krO" firstAttribute="leading" secondItem="oEh-Mw-SLq" secondAttribute="trailing" constant="8" id="6HX-Ge-wKz"/>
+                            <constraint firstItem="oEh-Mw-SLq" firstAttribute="leading" secondItem="QDs-UZ-9zq" secondAttribute="leading" constant="10" id="BCg-yo-tXh"/>
+                            <constraint firstItem="ODs-2X-krO" firstAttribute="centerY" secondItem="oEh-Mw-SLq" secondAttribute="centerY" id="Enw-4N-rDu"/>
+                            <constraint firstAttribute="trailing" secondItem="ODs-2X-krO" secondAttribute="trailing" constant="8" id="K2S-Xr-xEh"/>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="oEh-Mw-SLq" secondAttribute="bottom" constant="8" id="lfq-tM-1PW"/>
+                            <constraint firstItem="oEh-Mw-SLq" firstAttribute="top" secondItem="QDs-UZ-9zq" secondAttribute="top" constant="8" id="wSE-PP-LOy"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="QDs-UZ-9zq" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="I5g-e5-eCj"/>
+                    <constraint firstAttribute="trailing" secondItem="QDs-UZ-9zq" secondAttribute="trailing" id="KyV-J6-Tba"/>
+                    <constraint firstAttribute="bottom" secondItem="QDs-UZ-9zq" secondAttribute="bottom" id="NqJ-oT-JDz"/>
+                    <constraint firstItem="QDs-UZ-9zq" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="xf7-U3-0VK"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="msgLbl" destination="ODs-2X-krO" id="pR1-YH-sFk"/>
+            </connections>
+            <point key="canvasLocation" x="-382.44274809160305" y="48.591549295774648"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="pin.square.fill" catalog="system" width="128" height="114"/>
+        <namedColor name="ViewBGGrey">
+            <color red="0.13300000131130219" green="0.13300000131130219" blue="0.13300000131130219" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

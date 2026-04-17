@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Regular.otf">
+            <string>Poppins-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="AllCategoryCVC" id="gTV-IL-0wX" customClass="AllCategoryCVC" customModule="Vaporiana" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="200" height="121"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="200" height="121"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PQD-cM-MLi">
+                        <rect key="frame" x="0.0" y="0.0" width="200" height="60"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="203 1" translatesAutoresizingMaskIntoConstraints="NO" id="Lb0-ZH-IBQ">
+                                <rect key="frame" x="6" y="6" width="188" height="48"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="skeletonCornerRadius">
+                                        <real key="value" value="2"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.33000000000000002" alpha="0.69999999999999996" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Lb0-ZH-IBQ" firstAttribute="top" secondItem="PQD-cM-MLi" secondAttribute="top" constant="6" id="1d6-8I-fE4"/>
+                            <constraint firstAttribute="bottom" secondItem="Lb0-ZH-IBQ" secondAttribute="bottom" constant="6" id="X4M-ml-N3b"/>
+                            <constraint firstItem="Lb0-ZH-IBQ" firstAttribute="leading" secondItem="PQD-cM-MLi" secondAttribute="leading" constant="6" id="ZGY-Vj-c0C"/>
+                            <constraint firstAttribute="height" constant="60" id="dvg-w8-64S"/>
+                            <constraint firstAttribute="trailing" secondItem="Lb0-ZH-IBQ" secondAttribute="trailing" constant="6" id="vlI-iA-a8b"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="--" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bs4-Vd-rp7">
+                        <rect key="frame" x="2" y="66" width="196" height="14"/>
+                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="10"/>
+                        <color key="textColor" name="appColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="PQD-cM-MLi" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="35m-9Y-gVy"/>
+                <constraint firstItem="bs4-Vd-rp7" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="2" id="8mS-Sc-sUX"/>
+                <constraint firstAttribute="trailing" secondItem="bs4-Vd-rp7" secondAttribute="trailing" constant="2" id="TAX-KD-AEg"/>
+                <constraint firstItem="PQD-cM-MLi" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="i8Z-iX-PFS"/>
+                <constraint firstItem="bs4-Vd-rp7" firstAttribute="top" secondItem="PQD-cM-MLi" secondAttribute="bottom" constant="6" id="kKe-KH-bHL"/>
+                <constraint firstAttribute="trailing" secondItem="PQD-cM-MLi" secondAttribute="trailing" id="plX-nt-6GM"/>
+            </constraints>
+            <size key="customSize" width="200" height="121"/>
+            <connections>
+                <outlet property="bgView" destination="PQD-cM-MLi" id="G53-4I-EYf"/>
+                <outlet property="imgVw" destination="Lb0-ZH-IBQ" id="Pzg-Ax-2AE"/>
+                <outlet property="titleLbl" destination="bs4-Vd-rp7" id="jhY-fr-Xxq"/>
+            </connections>
+            <point key="canvasLocation" x="1.5267175572519083" y="-29.225352112676056"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="203 1" width="276" height="264"/>
+        <namedColor name="appColor">
+            <color red="1" green="0.4779999852180481" blue="0.039000000804662704" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

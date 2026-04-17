@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SchemeUserState</key>
+	<dict>
+		<key>Build Target.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>54</integer>
+		</dict>
+		<key>TapTap.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>0</integer>
+		</dict>
+		<key>TapTapShare.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>26</integer>
+		</dict>
+		<key>TapTapShareExtension.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>55</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>7CB5966228851E31006149C1</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>7CB5967828851E36006149C1</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>7CB5968228851E36006149C1</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>EB307D4A2DAF92E600504521</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>EB9F226E2E7A7F95004366D1</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>EB9F22852E7A8A05004366D1</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-Light.ttf">
+            <string>SpaceGrotesk-Light</string>
+        </array>
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light_Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TutorialJoinGroup" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="412" height="254"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kgZ-tY-6qy">
+                    <rect key="frame" x="50" y="28" width="312" height="100"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="coachAboutGroup" translatesAutoresizingMaskIntoConstraints="NO" id="OcK-z2-4hX">
+                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="EqQ-rW-4bn"/>
+                                <constraint firstAttribute="width" constant="100" id="Zkw-Ph-Xy8"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ABOUT THE GROUP" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ne2-NN-2KA">
+                            <rect key="frame" x="110" y="11.999999999999998" width="192" height="16.333333333333329"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="yellowNew"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Check rules and description." lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K9H-gw-LcC">
+                            <rect key="frame" x="112" y="30.333333333333336" width="192" height="16.333333333333336"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="K9H-gw-LcC" secondAttribute="trailing" constant="8" id="1Wq-6d-hus"/>
+                        <constraint firstItem="OcK-z2-4hX" firstAttribute="leading" secondItem="kgZ-tY-6qy" secondAttribute="leading" id="Eqg-aH-hmO"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="K9H-gw-LcC" secondAttribute="bottom" id="Oml-qf-lDp"/>
+                        <constraint firstItem="ne2-NN-2KA" firstAttribute="leading" secondItem="OcK-z2-4hX" secondAttribute="trailing" constant="10" id="Rgx-od-Yad"/>
+                        <constraint firstItem="ne2-NN-2KA" firstAttribute="top" secondItem="kgZ-tY-6qy" secondAttribute="top" constant="12" id="dj7-9f-4EW"/>
+                        <constraint firstAttribute="bottom" secondItem="OcK-z2-4hX" secondAttribute="bottom" id="pUF-zH-yUU"/>
+                        <constraint firstAttribute="trailing" secondItem="ne2-NN-2KA" secondAttribute="trailing" constant="10" id="s44-7d-A0M"/>
+                        <constraint firstItem="K9H-gw-LcC" firstAttribute="leading" secondItem="OcK-z2-4hX" secondAttribute="trailing" constant="12" id="sal-yD-ZIy"/>
+                        <constraint firstItem="OcK-z2-4hX" firstAttribute="top" secondItem="kgZ-tY-6qy" secondAttribute="top" id="w7t-EP-4M2"/>
+                        <constraint firstItem="K9H-gw-LcC" firstAttribute="top" secondItem="ne2-NN-2KA" secondAttribute="bottom" constant="2" id="yW0-Nf-4Rj"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="UGQ-wo-4xI">
+                    <rect key="frame" x="50" y="144" width="312" height="100"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="coachJoinGroup" translatesAutoresizingMaskIntoConstraints="NO" id="MZe-hi-gp4">
+                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="DXB-YB-UVX"/>
+                                <constraint firstAttribute="width" constant="100" id="eXT-2A-X6j"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=" JOIN GROUP" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K5M-a3-rR7">
+                            <rect key="frame" x="110" y="11.999999999999998" width="192" height="16.333333333333329"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="yellowNew"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Request to join if you’re not a member." lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Uvn-rj-sSg">
+                            <rect key="frame" x="112" y="30.333333333333339" width="192" height="32.666666666666657"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="Uvn-rj-sSg" firstAttribute="leading" secondItem="MZe-hi-gp4" secondAttribute="trailing" constant="12" id="6Xd-2L-GaV"/>
+                        <constraint firstAttribute="bottom" secondItem="MZe-hi-gp4" secondAttribute="bottom" id="B0R-nV-Stq"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Uvn-rj-sSg" secondAttribute="bottom" id="BU9-qK-9UW"/>
+                        <constraint firstItem="Uvn-rj-sSg" firstAttribute="top" secondItem="K5M-a3-rR7" secondAttribute="bottom" constant="2" id="PGV-Tm-bdg"/>
+                        <constraint firstItem="K5M-a3-rR7" firstAttribute="leading" secondItem="MZe-hi-gp4" secondAttribute="trailing" constant="10" id="Pbd-k7-uDg"/>
+                        <constraint firstAttribute="trailing" secondItem="K5M-a3-rR7" secondAttribute="trailing" constant="10" id="TDO-Bw-51E"/>
+                        <constraint firstItem="K5M-a3-rR7" firstAttribute="top" secondItem="UGQ-wo-4xI" secondAttribute="top" constant="12" id="TK7-ni-SSg"/>
+                        <constraint firstItem="MZe-hi-gp4" firstAttribute="leading" secondItem="UGQ-wo-4xI" secondAttribute="leading" id="UEJ-jG-NNh"/>
+                        <constraint firstAttribute="trailing" secondItem="Uvn-rj-sSg" secondAttribute="trailing" constant="8" id="fwr-KP-2Fh"/>
+                        <constraint firstItem="MZe-hi-gp4" firstAttribute="top" secondItem="UGQ-wo-4xI" secondAttribute="top" id="osB-4L-5UX"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="UGQ-wo-4xI" secondAttribute="trailing" constant="50" id="TEc-SE-c0K"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="kgZ-tY-6qy" secondAttribute="trailing" constant="50" id="Zcf-kP-V0X"/>
+                <constraint firstAttribute="bottom" secondItem="UGQ-wo-4xI" secondAttribute="bottom" constant="10" id="e5S-05-nmR"/>
+                <constraint firstItem="UGQ-wo-4xI" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="50" id="fbG-jM-mnw"/>
+                <constraint firstItem="UGQ-wo-4xI" firstAttribute="top" secondItem="kgZ-tY-6qy" secondAttribute="bottom" constant="16" id="fp9-J7-aUu"/>
+                <constraint firstItem="kgZ-tY-6qy" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="50" id="zUC-bH-WOB"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-512.97709923664115" y="-176.7605633802817"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="coachAboutGroup" width="97" height="97"/>
+        <image name="coachJoinGroup" width="97" height="97"/>
+        <namedColor name="whiteColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="yellowNew">
+            <color red="1" green="0.80000001192092896" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

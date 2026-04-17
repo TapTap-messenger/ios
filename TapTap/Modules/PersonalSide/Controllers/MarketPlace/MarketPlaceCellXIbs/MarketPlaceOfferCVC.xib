@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Regular.otf">
+            <string>Poppins-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MarketPlaceOfferCVC" id="gTV-IL-0wX" customClass="MarketPlaceOfferCVC" customModule="Vaporiana" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="290" height="214"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="290" height="214"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Group 1058" translatesAutoresizingMaskIntoConstraints="NO" id="EoW-YE-bdw">
+                        <rect key="frame" x="0.0" y="0.0" width="290" height="140"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="140" id="xhn-MQ-TtT"/>
+                        </constraints>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Logo_de_empresa_de_tecnologia 1" translatesAutoresizingMaskIntoConstraints="NO" id="wvx-oL-D6u">
+                        <rect key="frame" x="6" y="146" width="12" height="12"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="12" id="al0-Wg-noo"/>
+                            <constraint firstAttribute="height" constant="12" id="gCA-wQ-k9g"/>
+                        </constraints>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Star 6" translatesAutoresizingMaskIntoConstraints="NO" id="Wk6-8h-IAi">
+                        <rect key="frame" x="6" y="160" width="12" height="12"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="12" id="8On-JI-6B5"/>
+                            <constraint firstAttribute="height" constant="12" id="FNs-Pr-4CC"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="4.9   (1455)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="csP-QW-ZEp">
+                        <rect key="frame" x="22.000000000000004" y="160.33333333333334" width="43.333333333333343" height="11.333333333333343"/>
+                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="8"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tecnew" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="emw-vM-Dw6">
+                        <rect key="frame" x="22" y="146.33333333333334" width="264" height="11.333333333333343"/>
+                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="8"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="R$ 1.945,00" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yDu-1P-jTS">
+                        <rect key="frame" x="6" y="174" width="278" height="11.333333333333343"/>
+                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="8"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Notebook samsung Book i3 4g 256GB SSD 15,6...fhjfjhfjhfjhfjhfjNotebook samsung Book i3 4g 256GB SSD 15,6...fhjfjhfjhfjhfjhfj" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4Vd-ht-TKY">
+                        <rect key="frame" x="6" y="187.33333333333334" width="278" height="22.666666666666657"/>
+                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="8"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="dVc-Bu-L8o">
+                        <rect key="frame" x="192" y="159" width="90" height="14"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gla-cD-fEu">
+                                <rect key="frame" x="0.0" y="0.0" width="14" height="14"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="14" id="AGr-rx-XdI"/>
+                                    <constraint firstAttribute="width" constant="14" id="Z8U-Ef-1SX"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="likedeselected"/>
+                                <state key="selected" image="Likeselected"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="naa-m2-7Ev">
+                                <rect key="frame" x="20" y="0.0" width="14" height="14"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="14" id="ZeE-qx-wxL"/>
+                                    <constraint firstAttribute="height" constant="14" id="wyV-qB-4EW"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="newShare"/>
+                            </button>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="R9T-uE-pq3">
+                                <rect key="frame" x="40" y="0.0" width="50" height="14"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="5%" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="M9m-cR-Dyy">
+                                        <rect key="frame" x="6" y="0.0" width="38" height="14"/>
+                                        <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="10"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                                <real key="value" value="3"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                                <real key="value" value="0.0"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="shadowOffset">
+                                                <size key="value" width="0.0" height="1"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                                <color key="value" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" name="YellowNew"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="M9m-cR-Dyy" secondAttribute="trailing" constant="6" id="kE5-4O-NaZ"/>
+                                    <constraint firstItem="M9m-cR-Dyy" firstAttribute="leading" secondItem="R9T-uE-pq3" secondAttribute="leading" constant="6" id="sTd-Gu-EAI"/>
+                                    <constraint firstItem="M9m-cR-Dyy" firstAttribute="centerY" secondItem="R9T-uE-pq3" secondAttribute="centerY" id="uO0-RR-3Ul"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="8"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                    </stackView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="emw-vM-Dw6" secondAttribute="trailing" constant="4" id="1Rb-LV-raa"/>
+                <constraint firstItem="yDu-1P-jTS" firstAttribute="top" secondItem="Wk6-8h-IAi" secondAttribute="bottom" constant="2" id="2n9-I5-89E"/>
+                <constraint firstItem="csP-QW-ZEp" firstAttribute="centerY" secondItem="Wk6-8h-IAi" secondAttribute="centerY" id="3LP-99-HrG"/>
+                <constraint firstAttribute="trailing" secondItem="yDu-1P-jTS" secondAttribute="trailing" constant="6" id="7KL-bL-dip"/>
+                <constraint firstItem="emw-vM-Dw6" firstAttribute="leading" secondItem="wvx-oL-D6u" secondAttribute="trailing" constant="4" id="EKv-T9-oNd"/>
+                <constraint firstItem="wvx-oL-D6u" firstAttribute="top" secondItem="EoW-YE-bdw" secondAttribute="bottom" constant="6" id="HkF-Bu-D15"/>
+                <constraint firstAttribute="trailing" secondItem="dVc-Bu-L8o" secondAttribute="trailing" constant="8" id="Ieb-cc-KxS"/>
+                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="4Vd-ht-TKY" secondAttribute="bottom" constant="2" id="Ke7-Uf-E9E"/>
+                <constraint firstItem="EoW-YE-bdw" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="MVP-ql-WLe"/>
+                <constraint firstAttribute="trailing" secondItem="4Vd-ht-TKY" secondAttribute="trailing" constant="6" id="UsC-jq-clu"/>
+                <constraint firstAttribute="trailing" secondItem="EoW-YE-bdw" secondAttribute="trailing" id="Ymk-SP-kgU"/>
+                <constraint firstItem="EoW-YE-bdw" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="cJO-Vi-IBb"/>
+                <constraint firstItem="csP-QW-ZEp" firstAttribute="leading" secondItem="Wk6-8h-IAi" secondAttribute="trailing" constant="4" id="g1h-S2-y19"/>
+                <constraint firstItem="Wk6-8h-IAi" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="6" id="gfB-BH-a0X"/>
+                <constraint firstItem="dVc-Bu-L8o" firstAttribute="centerY" secondItem="csP-QW-ZEp" secondAttribute="centerY" id="gmr-VO-WgA"/>
+                <constraint firstItem="yDu-1P-jTS" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="6" id="hjy-v0-PTo"/>
+                <constraint firstItem="4Vd-ht-TKY" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="6" id="jQW-FV-wTE"/>
+                <constraint firstItem="emw-vM-Dw6" firstAttribute="centerY" secondItem="wvx-oL-D6u" secondAttribute="centerY" id="nW5-0K-zeL"/>
+                <constraint firstItem="4Vd-ht-TKY" firstAttribute="top" secondItem="yDu-1P-jTS" secondAttribute="bottom" constant="2" id="oQz-kW-hyn"/>
+                <constraint firstItem="wvx-oL-D6u" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="6" id="v61-D9-RiJ"/>
+                <constraint firstItem="Wk6-8h-IAi" firstAttribute="top" secondItem="wvx-oL-D6u" secondAttribute="bottom" constant="2" id="vgq-Xu-SnR"/>
+            </constraints>
+            <size key="customSize" width="290" height="215"/>
+            <connections>
+                <outlet property="btnLike" destination="gla-cD-fEu" id="FCL-G0-P3z"/>
+                <outlet property="btnShare" destination="naa-m2-7Ev" id="4ZV-OL-ob5"/>
+                <outlet property="desLbl" destination="4Vd-ht-TKY" id="RFJ-l6-a1O"/>
+                <outlet property="imgVw" destination="EoW-YE-bdw" id="n3o-Uo-HJ2"/>
+                <outlet property="priceLbl" destination="yDu-1P-jTS" id="wFc-PB-kGy"/>
+                <outlet property="ratingLbl" destination="csP-QW-ZEp" id="jf4-9D-iFh"/>
+                <outlet property="titleLbl" destination="emw-vM-Dw6" id="XTp-QZ-F4h"/>
+                <outlet property="viewSharePercentage" destination="R9T-uE-pq3" id="V1o-HT-MbS"/>
+            </connections>
+            <point key="canvasLocation" x="76.33587786259541" y="17.605633802816904"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Group 1058" width="354.66665649414062" height="156.66667175292969"/>
+        <image name="Likeselected" width="14" height="14"/>
+        <image name="Logo_de_empresa_de_tecnologia 1" width="52" height="49.666667938232422"/>
+        <image name="Star 6" width="16" height="16"/>
+        <image name="likedeselected" width="14" height="14"/>
+        <image name="newShare" width="512" height="500"/>
+        <namedColor name="YellowNew">
+            <color red="1" green="0.84299999475479126" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

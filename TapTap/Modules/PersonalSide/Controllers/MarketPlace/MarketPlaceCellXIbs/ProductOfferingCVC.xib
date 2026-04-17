@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Medium.otf">
+            <string>Poppins-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="ProductOfferingCVC" id="gTV-IL-0wX" customClass="ProductOfferingCVC" customModule="Vaporiana" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="164" height="133"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="164" height="133"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ipn-7d-3uO">
+                        <rect key="frame" x="0.0" y="0.0" width="164" height="133"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Ellipse1" translatesAutoresizingMaskIntoConstraints="NO" id="zxt-Rz-2ex">
+                                <rect key="frame" x="0.0" y="0.0" width="164" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="U3W-jD-Gpx"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="40"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Better  Performance" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4cZ-WA-cdx">
+                                <rect key="frame" x="0.0" y="82" width="164" height="47"/>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="12"/>
+                                <color key="textColor" name="appColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="4cZ-WA-cdx" secondAttribute="trailing" id="6Bd-h7-0O2"/>
+                            <constraint firstItem="4cZ-WA-cdx" firstAttribute="top" secondItem="zxt-Rz-2ex" secondAttribute="bottom" constant="2" id="LU7-nN-3bx"/>
+                            <constraint firstItem="4cZ-WA-cdx" firstAttribute="leading" secondItem="Ipn-7d-3uO" secondAttribute="leading" id="RLc-tE-Hpw"/>
+                            <constraint firstAttribute="trailing" secondItem="zxt-Rz-2ex" secondAttribute="trailing" id="V30-Q2-vRR"/>
+                            <constraint firstAttribute="bottom" secondItem="4cZ-WA-cdx" secondAttribute="bottom" constant="4" id="aMa-2d-Zi4"/>
+                            <constraint firstItem="zxt-Rz-2ex" firstAttribute="leading" secondItem="Ipn-7d-3uO" secondAttribute="leading" id="bYD-Rg-wdT"/>
+                            <constraint firstItem="zxt-Rz-2ex" firstAttribute="top" secondItem="Ipn-7d-3uO" secondAttribute="top" id="gaK-m4-nkH"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Ipn-7d-3uO" secondAttribute="trailing" id="17x-p5-8kn"/>
+                <constraint firstItem="Ipn-7d-3uO" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="6Mz-uu-adm"/>
+                <constraint firstItem="Ipn-7d-3uO" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Lli-H4-oCm"/>
+                <constraint firstAttribute="bottom" secondItem="Ipn-7d-3uO" secondAttribute="bottom" id="fL8-j6-IOp"/>
+            </constraints>
+            <size key="customSize" width="164" height="133"/>
+            <connections>
+                <outlet property="imgVw" destination="zxt-Rz-2ex" id="Xf4-I0-z8Q"/>
+                <outlet property="titleLbl" destination="4cZ-WA-cdx" id="QEo-Kk-sgR"/>
+            </connections>
+            <point key="canvasLocation" x="91.603053435114504" y="-3.1690140845070425"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Ellipse1" width="83.333335876464844" height="83.333335876464844"/>
+        <namedColor name="appColor">
+            <color red="1" green="0.4779999852180481" blue="0.039000000804662704" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

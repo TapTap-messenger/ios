@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light_Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="WebRtcGroupCallCVC" id="gTV-IL-0wX" customClass="WebRtcGroupCallCVC" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="273" height="186"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="273" height="186"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Diu-R7-vtY">
+                        <rect key="frame" x="0.0" y="0.0" width="273" height="186"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <integer key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <view hidden="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Nhh-si-KNV">
+                        <rect key="frame" x="0.0" y="5" width="273" height="176"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="placeHolder" translatesAutoresizingMaskIntoConstraints="NO" id="V1t-Kb-KSK">
+                                <rect key="frame" x="67.666666666666686" y="0.0" width="138" height="138"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="138" id="efu-iD-GoA"/>
+                                    <constraint firstAttribute="width" constant="138" id="gzA-Gd-pDM"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="69"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dNE-7W-KJ5">
+                                <rect key="frame" x="0.0" y="140" width="273" height="0.0"/>
+                                <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="12"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="voicenote" translatesAutoresizingMaskIntoConstraints="NO" id="Y9S-gn-JYX">
+                                <rect key="frame" x="67.666666666666686" y="144" width="138" height="30"/>
+                                <color key="tintColor" name="yellowNew"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="30" id="Byg-Hb-Vc2"/>
+                                </constraints>
+                            </imageView>
+                            <view contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="eC7-F9-w7R" customClass="WaveformView" customModule="TapTap" customModuleProvider="target">
+                                <rect key="frame" x="67.666666666666686" y="144" width="138" height="30"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="dNE-7W-KJ5" secondAttribute="trailing" id="1Ha-Sa-B77"/>
+                            <constraint firstItem="dNE-7W-KJ5" firstAttribute="leading" secondItem="Nhh-si-KNV" secondAttribute="leading" id="F5m-cB-IcC"/>
+                            <constraint firstAttribute="bottom" secondItem="Y9S-gn-JYX" secondAttribute="bottom" constant="2" id="L1I-Ql-Swt"/>
+                            <constraint firstItem="V1t-Kb-KSK" firstAttribute="centerX" secondItem="Nhh-si-KNV" secondAttribute="centerX" id="O9S-sK-9nX"/>
+                            <constraint firstItem="dNE-7W-KJ5" firstAttribute="top" secondItem="V1t-Kb-KSK" secondAttribute="bottom" constant="2" id="OGF-xr-4fL"/>
+                            <constraint firstItem="Y9S-gn-JYX" firstAttribute="top" secondItem="dNE-7W-KJ5" secondAttribute="bottom" constant="4" id="WSE-bZ-qBz"/>
+                            <constraint firstItem="eC7-F9-w7R" firstAttribute="top" secondItem="Y9S-gn-JYX" secondAttribute="top" id="Xr8-Sx-3hk"/>
+                            <constraint firstItem="eC7-F9-w7R" firstAttribute="trailing" secondItem="Y9S-gn-JYX" secondAttribute="trailing" id="ajd-XD-5Qp"/>
+                            <constraint firstItem="V1t-Kb-KSK" firstAttribute="top" secondItem="Nhh-si-KNV" secondAttribute="top" id="bik-bF-Eyd"/>
+                            <constraint firstItem="Y9S-gn-JYX" firstAttribute="width" secondItem="V1t-Kb-KSK" secondAttribute="width" id="c6s-0K-zPI"/>
+                            <constraint firstItem="eC7-F9-w7R" firstAttribute="leading" secondItem="Y9S-gn-JYX" secondAttribute="leading" id="fHL-Ih-AoA"/>
+                            <constraint firstItem="eC7-F9-w7R" firstAttribute="bottom" secondItem="Y9S-gn-JYX" secondAttribute="bottom" id="hWd-A4-Pp7"/>
+                            <constraint firstItem="Y9S-gn-JYX" firstAttribute="centerX" secondItem="V1t-Kb-KSK" secondAttribute="centerX" id="vLj-WY-MAg"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Nhh-si-KNV" firstAttribute="leading" secondItem="Diu-R7-vtY" secondAttribute="leading" id="0He-cp-Hbo"/>
+                <constraint firstAttribute="trailing" secondItem="Diu-R7-vtY" secondAttribute="trailing" id="0Uy-sI-5pW"/>
+                <constraint firstItem="Nhh-si-KNV" firstAttribute="trailing" secondItem="Diu-R7-vtY" secondAttribute="trailing" id="8oW-NL-ovH"/>
+                <constraint firstItem="Diu-R7-vtY" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="E43-uK-64x"/>
+                <constraint firstItem="Diu-R7-vtY" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Hug-qK-2eL"/>
+                <constraint firstAttribute="bottom" secondItem="Diu-R7-vtY" secondAttribute="bottom" id="OFA-Og-CC8"/>
+                <constraint firstItem="Nhh-si-KNV" firstAttribute="centerY" secondItem="Diu-R7-vtY" secondAttribute="centerY" id="ehT-7o-O4a"/>
+            </constraints>
+            <size key="customSize" width="273" height="186"/>
+            <userDefinedRuntimeAttributes>
+                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                    <integer key="value" value="10"/>
+                </userDefinedRuntimeAttribute>
+            </userDefinedRuntimeAttributes>
+            <connections>
+                <outlet property="audioWaveImg" destination="Y9S-gn-JYX" id="SbP-7j-Rzy"/>
+                <outlet property="remoteView" destination="Diu-R7-vtY" id="fL0-Sf-yGb"/>
+                <outlet property="userImgVw" destination="V1t-Kb-KSK" id="vUu-2F-zUJ"/>
+                <outlet property="userInfoVw" destination="Nhh-si-KNV" id="xgB-Qi-JWE"/>
+                <outlet property="userNameLbl" destination="dNE-7W-KJ5" id="z0Z-vS-XSk"/>
+                <outlet property="waveformView" destination="eC7-F9-w7R" id="h5D-uo-yxd"/>
+            </connections>
+            <point key="canvasLocation" x="-173.2824427480916" y="91.549295774647888"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="placeHolder" width="138" height="138"/>
+        <image name="voicenote" width="204" height="29"/>
+        <namedColor name="yellowNew">
+            <color red="1" green="0.80000001192092896" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

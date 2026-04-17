@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MarketPlaceBannerCVC" id="gTV-IL-0wX" customClass="MarketPlaceBannerCVC" customModule="Vaporiana" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="395" height="202"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="395" height="202"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Group 1053" translatesAutoresizingMaskIntoConstraints="NO" id="huY-AT-WI7">
+                        <rect key="frame" x="0.0" y="0.0" width="395" height="154"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="154" id="YTV-MB-khA"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="20"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="huY-AT-WI7" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="1fz-DG-Goq"/>
+                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="huY-AT-WI7" secondAttribute="bottom" id="9hy-A9-77c"/>
+                <constraint firstItem="huY-AT-WI7" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="mfA-da-2wV"/>
+                <constraint firstAttribute="trailing" secondItem="huY-AT-WI7" secondAttribute="trailing" id="neL-2V-hms"/>
+            </constraints>
+            <size key="customSize" width="395" height="202"/>
+            <connections>
+                <outlet property="bannerImgVw" destination="huY-AT-WI7" id="Dvt-wy-Es4"/>
+            </connections>
+            <point key="canvasLocation" x="147.32824427480915" y="21.126760563380284"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Group 1053" width="354.66665649414062" height="156.66667175292969"/>
+    </resources>
+</document>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light_Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="DownloadProgressView" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="403" height="104"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tdx-HW-RX4">
+                    <rect key="frame" x="0.0" y="0.0" width="403" height="104"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Downloading video…" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="90U-Av-cZf">
+                            <rect key="frame" x="10" y="9.9999999999999982" width="383" height="28.333333333333329"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="22"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="O24-5k-5Xg">
+                            <rect key="frame" x="10" y="74" width="383" height="10"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="10" id="0FY-4b-7hQ"/>
+                            </constraints>
+                            <color key="progressTintColor" name="yellowNew"/>
+                        </progressView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0%" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DtA-ih-61Q">
+                            <rect key="frame" x="10" y="42.333333333333336" width="383" height="25.666666666666664"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="20"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" name="ViewBGGrey"/>
+                    <constraints>
+                        <constraint firstItem="DtA-ih-61Q" firstAttribute="leading" secondItem="tdx-HW-RX4" secondAttribute="leading" constant="10" id="7fG-rs-Non"/>
+                        <constraint firstAttribute="trailing" secondItem="O24-5k-5Xg" secondAttribute="trailing" constant="10" id="Bhq-eq-cv5"/>
+                        <constraint firstItem="90U-Av-cZf" firstAttribute="top" secondItem="tdx-HW-RX4" secondAttribute="top" constant="10" id="M3C-x1-gqz"/>
+                        <constraint firstAttribute="trailing" secondItem="90U-Av-cZf" secondAttribute="trailing" constant="10" id="Vc5-GN-kRj"/>
+                        <constraint firstItem="O24-5k-5Xg" firstAttribute="leading" secondItem="tdx-HW-RX4" secondAttribute="leading" constant="10" id="W7G-68-BjA"/>
+                        <constraint firstAttribute="trailing" secondItem="DtA-ih-61Q" secondAttribute="trailing" constant="10" id="W7M-eN-Sfz"/>
+                        <constraint firstItem="90U-Av-cZf" firstAttribute="leading" secondItem="tdx-HW-RX4" secondAttribute="leading" constant="10" id="hBL-un-vdB"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="O24-5k-5Xg" secondAttribute="bottom" constant="10" id="iKI-eW-6Vz"/>
+                        <constraint firstItem="O24-5k-5Xg" firstAttribute="top" secondItem="DtA-ih-61Q" secondAttribute="bottom" constant="6" id="idI-3t-ggi"/>
+                        <constraint firstItem="DtA-ih-61Q" firstAttribute="top" secondItem="90U-Av-cZf" secondAttribute="bottom" constant="4" id="xAb-le-5iZ"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="tdx-HW-RX4" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="QCt-0K-Bgn"/>
+                <constraint firstAttribute="bottom" secondItem="tdx-HW-RX4" secondAttribute="bottom" id="UAQ-AV-yel"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="tdx-HW-RX4" secondAttribute="trailing" id="eSy-Il-AEU"/>
+                <constraint firstItem="tdx-HW-RX4" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="zYz-R5-G4s"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="progressVw" destination="O24-5k-5Xg" id="1gk-Rk-czp"/>
+                <outlet property="progresslbl" destination="DtA-ih-61Q" id="dhC-2d-p7z"/>
+            </connections>
+            <point key="canvasLocation" x="-316.79389312977099" y="-220.42253521126761"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="ViewBGGrey">
+            <color red="0.13300000131130219" green="0.13300000131130219" blue="0.13300000131130219" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="whiteColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="yellowNew">
+            <color red="1" green="0.80000001192092896" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

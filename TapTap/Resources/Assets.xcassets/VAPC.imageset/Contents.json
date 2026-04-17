@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "DALL·E 2023-12-22 16.01.52 - Design a simple and clear icon for a finance app that is easily visible as a thumbnail 1.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "DALL·E 2023-12-22 16.01.52 - Design a simple and clear icon for a finance app that is easily visible as a thumbnail 1@2x.png",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "DALL·E 2023-12-22 16.01.52 - Design a simple and clear icon for a finance app that is easily visible as a thumbnail 1@3x.png",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

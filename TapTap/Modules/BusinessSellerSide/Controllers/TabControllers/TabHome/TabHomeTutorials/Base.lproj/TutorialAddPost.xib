@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="SpaceGrotesk-Light.ttf">
+            <string>SpaceGrotesk-Light</string>
+        </array>
+        <array key="SpaceGrotesk-VariableFont_wght.ttf">
+            <string>SpaceGrotesk-Light_Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TutorialAddPost" customModule="TapTap" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="403" height="377"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="maC-N7-bu5">
+                    <rect key="frame" x="50" y="131" width="333" height="100"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="coachAddPost" translatesAutoresizingMaskIntoConstraints="NO" id="e3L-TR-MBB">
+                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="100" id="vfu-fu-yvF"/>
+                                <constraint firstAttribute="height" constant="100" id="wek-xb-yXO"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="NEW POST" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="v2x-sY-SQv">
+                            <rect key="frame" x="110" y="11.999999999999998" width="213" height="16.333333333333329"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="yellowNew"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Open the post creator." lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mgT-BG-grh">
+                            <rect key="frame" x="112" y="30.333333333333343" width="213" height="16.333333333333329"/>
+                            <fontDescription key="fontDescription" name="SpaceGrotesk-Light_Medium" family="Space Grotesk" pointSize="14"/>
+                            <color key="textColor" name="whiteColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="mgT-BG-grh" firstAttribute="top" secondItem="v2x-sY-SQv" secondAttribute="bottom" constant="2" id="A7T-Id-hut"/>
+                        <constraint firstItem="e3L-TR-MBB" firstAttribute="top" secondItem="maC-N7-bu5" secondAttribute="top" id="CwR-L6-dcF"/>
+                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="mgT-BG-grh" secondAttribute="bottom" id="GMa-ft-Muh"/>
+                        <constraint firstAttribute="trailing" secondItem="mgT-BG-grh" secondAttribute="trailing" constant="8" id="HWO-sY-BFb"/>
+                        <constraint firstItem="v2x-sY-SQv" firstAttribute="top" secondItem="maC-N7-bu5" secondAttribute="top" constant="12" id="IQD-5u-oKi"/>
+                        <constraint firstItem="e3L-TR-MBB" firstAttribute="leading" secondItem="maC-N7-bu5" secondAttribute="leading" id="IRu-Bt-IEe"/>
+                        <constraint firstAttribute="trailing" secondItem="v2x-sY-SQv" secondAttribute="trailing" constant="10" id="gzy-OS-zFF"/>
+                        <constraint firstItem="v2x-sY-SQv" firstAttribute="leading" secondItem="e3L-TR-MBB" secondAttribute="trailing" constant="10" id="l8n-cB-AgB"/>
+                        <constraint firstAttribute="bottom" secondItem="e3L-TR-MBB" secondAttribute="bottom" id="rRy-22-ZYd"/>
+                        <constraint firstItem="mgT-BG-grh" firstAttribute="leading" secondItem="e3L-TR-MBB" secondAttribute="trailing" constant="12" id="wsD-sd-TEk"/>
+                    </constraints>
+                </view>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="arrowAddPost" translatesAutoresizingMaskIntoConstraints="NO" id="FJ6-M7-G1I">
+                    <rect key="frame" x="98.666666666666671" y="231" width="48.000000000000014" height="146"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="146" id="DKL-yG-vgo"/>
+                        <constraint firstAttribute="width" constant="48" id="PYD-vY-ogU"/>
+                    </constraints>
+                </imageView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="FJ6-M7-G1I" firstAttribute="centerX" secondItem="e3L-TR-MBB" secondAttribute="centerX" multiplier="1.45" id="9RY-we-U6h"/>
+                <constraint firstItem="FJ6-M7-G1I" firstAttribute="top" secondItem="maC-N7-bu5" secondAttribute="bottom" id="CcR-ip-YbC"/>
+                <constraint firstAttribute="bottom" secondItem="FJ6-M7-G1I" secondAttribute="bottom" id="JWB-gY-98C"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="maC-N7-bu5" secondAttribute="trailing" constant="20" id="YOl-mU-u2e"/>
+                <constraint firstItem="maC-N7-bu5" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="50" id="uBV-hW-oKh"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="-500" y="-71.478873239436624"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="arrowAddPost" width="49.666667938232422" height="154.66667175292969"/>
+        <image name="coachAddPost" width="97" height="97"/>
+        <namedColor name="whiteColor">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="yellowNew">
+            <color red="1" green="0.80000001192092896" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
